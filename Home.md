@@ -6,4 +6,4 @@ Welcome to the tinydb wiki!
   - 赵旺（zhaowang@ruc.edu.cn, 18811371109）
 
 + Catalog information
-  - [Storage Manage](https://github.com/taoyouxian/tinydb/wiki/SM)
+  - [Storage Manage](https://github.com/taoyouxian/tinydb/wiki/Storage-Manage)
