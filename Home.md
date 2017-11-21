@@ -24,3 +24,4 @@ Please refer to the user manual for additional information on how to use [TinyDB
   - Exp3: [SPJ Algorithm](https://github.com/taoyouxian/tinydb/blob/master/report/实验三《SPJ算法》报告.pdf)
 + FAQ
   - [QT Installation](https://github.com/taoyouxian/tinydb/wiki/QT-installation)
+  - [Test Data](https://github.com/taoyouxian/tinydb/wiki/Test-data)
