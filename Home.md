@@ -9,6 +9,7 @@ Welcome to the tinydb wiki!
   - [Storage Manage](https://github.com/taoyouxian/tinydb/wiki/Storage-Manage)
   - [B+ Tree Index](https://github.com/taoyouxian/tinydb/wiki/B-Plus-Tree-Index)
   - [SPJ](https://github.com/taoyouxian/tinydb/wiki/SPJ)
+  - [Query Execution](https://github.com/taoyouxian/tinydb/wiki/Query-Execution)
 
 Please refer to the user manual for additional information on how to use [TinyDB]:
 + Getting Started
@@ -22,6 +23,7 @@ Please refer to the user manual for additional information on how to use [TinyDB
   - Exp1: [Storage Manage](https://github.com/taoyouxian/tinydb/blob/master/report/实验一《存储管理》报告.pdf)
   - Exp2: [B+ Tree Index](https://github.com/taoyouxian/tinydb/blob/master/report/实验二《索引存储》报告.pdf)
   - Exp3: [SPJ Algorithm](https://github.com/taoyouxian/tinydb/blob/master/report/实验三《SPJ算法》报告.pdf)
+  - Exp3: [Query Execution](https://github.com/taoyouxian/tinydb/blob/master/report/实验四《查询执行》报告.pdf)
 + FAQ
   - [QT Installation](https://github.com/taoyouxian/tinydb/wiki/QT-installation)
   - [Test Data](https://github.com/taoyouxian/tinydb/wiki/Test-data)
