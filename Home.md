@@ -11,7 +11,7 @@ Welcome to the I*DB wiki!
   - [SPJ](https://github.com/taoyouxian/tinydb/wiki/SPJ)
   - [Query Execution](https://github.com/taoyouxian/tinydb/wiki/Query-Execution)
 
-Please refer to the user manual for additional information on how to use [TinyDB]:
+Please refer to the user manual for additional information on how to use [I*DB]:
 + Getting Started
   - [Manual Installation](https://github.com/taoyouxian/tinydb/blob/master/README.md#installation-instructions)
   - [Uploading new datasets](https://github.com/taoyouxian/tinydb/wiki/Instructions-for-uploading-new-datasets)
