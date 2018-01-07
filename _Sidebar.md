@@ -16,3 +16,4 @@
 
 + FAQ
   - [QT Installation](https://github.com/taoyouxian/tinydb/wiki/QT-installation)
+  - [Test Data](https://github.com/taoyouxian/I-DB/wiki/Test-data)
