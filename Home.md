@@ -1,4 +1,4 @@
-Welcome to the rubdb wiki!
+Welcome to the I*DB wiki!
 + Member information (Order By Name Letter)
   - 陶友贤（taoyouxian@ruc.edu.cn）
   - 修晔良（xiuyeliang@ruc.edu.cn）
