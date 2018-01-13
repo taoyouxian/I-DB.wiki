@@ -13,7 +13,6 @@
   - Exp4: [Query Execution](https://github.com/taoyouxian/I-DB/blob/master/report/实验四《查询分析》报告.pdf)
   - Exp5: [Query Optimization](https://github.com/taoyouxian/I-DB/blob/master/report/实验五《查询优化与执行》报告.pdf)
 + Update
-  - [...](https://github.com/taoyouxian/I-DB/wiki/...), by 2018.01.07
   - [Query-analysis](https://github.com/taoyouxian/I-DB/wiki/Query-analysis), 2018.01.05
   - [QT-integration](https://github.com/taoyouxian/I-DB/wiki/QT-integration), 2018.01.06
   - [Storage-update](https://github.com/taoyouxian/I-DB/wiki/Storage-update), 2018.01.08
