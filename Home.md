@@ -27,9 +27,11 @@ Please refer to the user manual for additional information on how to use [I*DB]:
   - Exp4: [Query Execution](https://github.com/taoyouxian/I-DB/blob/master/report/实验四《查询执行》报告.pdf)
   - Exp5: [Query Optimization](https://github.com/taoyouxian/I-DB/blob/master/report/实验五《查询优化》报告.pdf)
 + Update
-  - [...](https://github.com/taoyouxian/I-DB/wiki/...)
-  - [2018.01.07](https://github.com/taoyouxian/I-DB/wiki/QT-integration)
-  - [2018.01.08](https://github.com/taoyouxian/I-DB/wiki/storage-update)
+  - [...](https://github.com/taoyouxian/I-DB/wiki/...), by 2018.01.07
+  - [Query-analysis](https://github.com/taoyouxian/I-DB/wiki/Query-analysis), 2018.01.05
+  - [QT-integration](https://github.com/taoyouxian/I-DB/wiki/QT-integration), 2018.01.06
+  - [PPT](https://github.com/taoyouxian/I-DB/wiki/PPT-update), 2018.01.07
+  - [Storage-update](https://github.com/taoyouxian/I-DB/wiki/Storage-update), 2018.01.08
 + FAQ
   - [QT Installation](https://github.com/taoyouxian/I-DB/wiki/QT-installation)
   - [Test Data](https://github.com/taoyouxian/I-DB/wiki/Test-data)
