@@ -26,6 +26,10 @@ Please refer to the user manual for additional information on how to use [I*DB]:
   - Exp3: [SPJ Algorithm](https://github.com/taoyouxian/I-DB/blob/master/report/实验三《SPJ算法》报告.pdf)
   - Exp4: [Query Execution](https://github.com/taoyouxian/I-DB/blob/master/report/实验四《查询执行》报告.pdf)
   - Exp5: [Query Optimization](https://github.com/taoyouxian/I-DB/blob/master/report/实验五《查询优化》报告.pdf)
++ Update
+  - [...](https://github.com/taoyouxian/I-DB/wiki/...)
+  - [2018.01.07](https://github.com/taoyouxian/I-DB/wiki/QT-integration)
+  - [2018.01.08](https://github.com/taoyouxian/I-DB/wiki/storage-update)
 + FAQ
   - [QT Installation](https://github.com/taoyouxian/I-DB/wiki/QT-installation)
   - [Test Data](https://github.com/taoyouxian/I-DB/wiki/Test-data)
