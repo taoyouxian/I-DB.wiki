@@ -18,7 +18,6 @@ Please refer to the user manual for additional information on how to use [I*DB]:
   - [Uploading new datasets](https://github.com/taoyouxian/I-DB/wiki/Instructions-for-uploading-new-datasets)
 + User Manual
   - [System Overview](https://github.com/taoyouxian/I-DB/wiki/System-Overview)
-  - [Functionalities and Options](https://github.com/taoyouxian/I-DB/wiki/Functionalities-and-Options)
   - [Algorithm](https://github.com/taoyouxian/I-DB/wiki/Algorithm)
   - [System Operation Instructions](https://github.com/taoyouxian/I-DB/wiki/System-operation-instructions)
 + Report
