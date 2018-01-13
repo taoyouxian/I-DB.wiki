@@ -31,8 +31,8 @@ Please refer to the user manual for additional information on how to use [I*DB]:
   - [...](https://github.com/taoyouxian/I-DB/wiki/...), by 2018.01.07
   - [Query-analysis](https://github.com/taoyouxian/I-DB/wiki/Query-analysis), 2018.01.05
   - [QT-integration](https://github.com/taoyouxian/I-DB/wiki/QT-integration), 2018.01.06
-  - [PPT](https://github.com/taoyouxian/I-DB/wiki/PPT-update), 2018.01.07
   - [Storage-update](https://github.com/taoyouxian/I-DB/wiki/Storage-update), 2018.01.08
+  - [PPT-update](https://github.com/taoyouxian/I-DB/blob/master/report/20180108_数据库_更新.pdf), 2018.01.13
 + FAQ
   - [QT Installation](https://github.com/taoyouxian/I-DB/wiki/QT-installation)
   - [Test Data](https://github.com/taoyouxian/I-DB/wiki/Test-data)
