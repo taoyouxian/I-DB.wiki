@@ -25,8 +25,8 @@ Please refer to the user manual for additional information on how to use [I*DB]:
   - Exp1: [Storage Manage](https://github.com/taoyouxian/I-DB/blob/master/report/实验一《存储管理》报告.pdf)
   - Exp2: [B+ Tree Index](https://github.com/taoyouxian/I-DB/blob/master/report/实验二《索引存储》报告.pdf)
   - Exp3: [SPJ Algorithm](https://github.com/taoyouxian/I-DB/blob/master/report/实验三《SPJ算法》报告.pdf)
-  - Exp4: [Query Execution](https://github.com/taoyouxian/I-DB/blob/master/report/实验四《查询执行》报告.pdf)
-  - Exp5: [Query Optimization](https://github.com/taoyouxian/I-DB/blob/master/report/实验五《查询优化》报告.pdf)
+  - Exp4: [Query Execution](https://github.com/taoyouxian/I-DB/blob/master/report/实验四《查询分析》报告.pdf)
+  - Exp5: [Query Optimization](https://github.com/taoyouxian/I-DB/blob/master/report/实验五《查询优化与执行》报告.pdf)
 + Update
   - [...](https://github.com/taoyouxian/I-DB/wiki/...), by 2018.01.07
   - [Query-analysis](https://github.com/taoyouxian/I-DB/wiki/Query-analysis), 2018.01.05
